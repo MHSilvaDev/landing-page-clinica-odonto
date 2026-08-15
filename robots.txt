@@ -1,0 +1,17 @@
+# Robots.txt — Odontologia Premium
+# https://odontologiapremium.com.br
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://odontologiapremium.com.br/sitemap.xml
+
+# Bloquear acesso a diretórios sensíveis
+Disallow: /admin/
+Disallow: /api/
+Disallow: /.git/
+
+# Permitir crawlers de imagens
+User-agent: Googlebot-Image
+Allow: /assets/images/
