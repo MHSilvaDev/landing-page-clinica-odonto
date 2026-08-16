@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="assets/images/hero-dental.png" alt="Odontologia Premium — Preview" width="90%" style="border-radius: 12px;" />
+<img src="assets/images/print-clinica-odonto.png" alt="Odontologia Premium — Preview" width="90%" style="border-radius: 12px;" />
 
 </div>
 
@@ -29,19 +29,19 @@ Landing page desenvolvida para uma **clínica odontológica fictícia (Odontolog
 
 ## ✨ Funcionalidades
 
-| Funcionalidade | Descrição |
-|:---|:---|
-| 🎨 **Design premium** | Paleta teal/esmeralda (saúde e confiança), tipografia e espaçamento consistentes via CSS Custom Properties |
-| 📱 **Totalmente responsivo** | Layout adaptado para mobile, tablet e desktop |
-| 🖼️ **Imagens otimizadas em WebP** | Todas as imagens usam `<picture>` com `.webp` (moderno) e `.png` como fallback para navegadores antigos |
-| 📊 **Contadores animados** | Estatísticas da clínica animam ao entrar na viewport usando IntersectionObserver |
-| 📝 **Formulário de contato funcional** | Validação inline, máscara de telefone e feedback visual de envio (pronto para integrar a um backend real) |
-| 🍔 **Menu mobile** | Menu hambúrguer com fechamento via tecla Escape e clique fora |
-| 💬 **CTA duplo** | Botões de contato direto por telefone e WhatsApp na seção de CTA |
-| 🎭 **Scroll reveal** | Animações de entrada suaves conforme os elementos aparecem na viewport |
-| 🔍 **SEO otimizado** | Meta tags, Open Graph, Twitter Cards, Schema.org (`Dentist`), sitemap.xml e robots.txt |
-| ♿ **Acessibilidade** | ARIA labels, `aria-label` no formulário, navegação por teclado, hierarquia de headings correta |
-| ⚡ **Performance** | `loading="lazy"`, `width`/`height` para evitar CLS, WebP ~90% mais leve que PNG |
+| Funcionalidade                         | Descrição                                                                                                  |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------- |
+| 🎨 **Design premium**                  | Paleta teal/esmeralda (saúde e confiança), tipografia e espaçamento consistentes via CSS Custom Properties |
+| 📱 **Totalmente responsivo**           | Layout adaptado para mobile, tablet e desktop                                                              |
+| 🖼️ **Imagens otimizadas em WebP**      | Todas as imagens usam `<picture>` com `.webp` (moderno) e `.png` como fallback para navegadores antigos    |
+| 📊 **Contadores animados**             | Estatísticas da clínica animam ao entrar na viewport usando IntersectionObserver                           |
+| 📝 **Formulário de contato funcional** | Validação inline, máscara de telefone e feedback visual de envio (pronto para integrar a um backend real)  |
+| 🍔 **Menu mobile**                     | Menu hambúrguer com fechamento via tecla Escape e clique fora                                              |
+| 💬 **CTA duplo**                       | Botões de contato direto por telefone e WhatsApp na seção de CTA                                           |
+| 🎭 **Scroll reveal**                   | Animações de entrada suaves conforme os elementos aparecem na viewport                                     |
+| 🔍 **SEO otimizado**                   | Meta tags, Open Graph, Twitter Cards, Schema.org (`Dentist`), sitemap.xml e robots.txt                     |
+| ♿ **Acessibilidade**                  | ARIA labels, `aria-label` no formulário, navegação por teclado, hierarquia de headings correta             |
+| ⚡ **Performance**                     | `loading="lazy"`, `width`/`height` para evitar CLS, WebP ~90% mais leve que PNG                            |
 
 ---
 
@@ -116,11 +116,11 @@ npx serve .
 
 O projeto está pronto para deploy em qualquer plataforma de hospedagem estática:
 
-| Plataforma | Comando / Ação |
-|:---|:---|
+| Plataforma       | Comando / Ação                            |
+| :--------------- | :---------------------------------------- |
 | **GitHub Pages** | Ative nas Settings → Pages → Branch: main |
-| **Netlify** | Drag & drop da pasta no dashboard |
-| **Vercel** | `vercel --prod` |
+| **Netlify**      | Drag & drop da pasta no dashboard         |
+| **Vercel**       | `vercel --prod`                           |
 
 ---
 
